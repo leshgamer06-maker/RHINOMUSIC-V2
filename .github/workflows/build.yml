@@ -9,6 +9,11 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
+      - name: Install Gradle
+        run: |
+          wget https://services.gradle.org/distributions/gradle-8.5-bin.zip
+          unzip gradle-8.5-bin.zip
+          echo "PATH=$PATH:$PWD/gradle-8.5/bin" >> $GITHUB_ENV
       - name: Build APK
         run: gradle assembleDebug
       - name: Upload APK
