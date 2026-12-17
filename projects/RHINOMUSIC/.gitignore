@@ -1,0 +1,10 @@
+.gradle/
+build/
+app/build/
+aapt2*
+aapt2_*
+aapt2-*
+aapt2.deb
+armtools.zip
+armtools/
+local.properties
